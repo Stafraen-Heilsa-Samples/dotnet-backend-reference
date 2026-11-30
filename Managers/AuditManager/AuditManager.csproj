@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Audit.Managers.AuditManager</AssemblyName>
+        <RootNamespace>Directorate.Health.Audit.Managers.AuditManager</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Directorate.Health.Library.ApikeyAuthentication" Version="2026.9.22.1827" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Core\Configuration\Configuration.csproj" />
+      <ProjectReference Include="..\..\Core\Contracts\Contracts.csproj" />
+      <ProjectReference Include="..\..\Core\Providers\Providers.csproj" />
+      <ProjectReference Include="..\..\Repositories\AuditDatabaseAccess\AuditDatabaseAccess.csproj" />
+    </ItemGroup>
+
+</Project>

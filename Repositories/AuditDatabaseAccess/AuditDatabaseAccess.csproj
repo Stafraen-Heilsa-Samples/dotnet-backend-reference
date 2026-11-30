@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Audit.Repositories.AuditDatabaseAccess</AssemblyName>
+        <RootNamespace>Directorate.Health.Audit.Repositories.AuditDatabaseAccess</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Core\Configuration\Configuration.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Directorate.Health.Library.Dapper" Version="2026.9.22.1828" />
+        <PackageReference Include="Directorate.Health.Library.Prometheus" Version="2026.10.26.1236" />
+        <PackageReference Include="Directorate.Health.Library.HealthChecks" Version="2026.9.22.1828" />
+        <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+    </ItemGroup>
+
+</Project>

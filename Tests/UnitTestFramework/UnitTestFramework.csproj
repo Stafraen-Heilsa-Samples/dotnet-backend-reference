@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Tests.UnitTestFramework</AssemblyName>
+        <RootNamespace>Directorate.Health.Tests.UnitTestFramework</RootNamespace>
+        <IsTestProject>true</IsTestProject>
+        <WarningLevel>0</WarningLevel>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Directorate.Health.Library.FastEndpoints" Version="2026.6.25.1034" />
+        <PackageReference Include="Moq" Version="4.21.0" />
+        <PackageReference Include="DotNetProjectParser" Version="1.0.2" />
+        <PackageReference Include="Directorate.Health.Library.Dapper" Version="2026.9.22.1828" />
+        <PackageReference Include="Microsoft.OpenApi.Kiota.Builder" Version="1.38.0" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+    </ItemGroup>
+
+</Project>

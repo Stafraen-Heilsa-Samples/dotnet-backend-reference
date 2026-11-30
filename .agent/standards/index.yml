@@ -1,0 +1,57 @@
+architecture:
+  onion-architecture:
+    description: Onion Architecture layers, inward dependency flow, layer responsibilities
+  project-structure:
+    description: Solution layout, folder organization, naming conventions, namespace rules
+
+api:
+  fastendpoints:
+    description: FastEndpoints REPR pattern, endpoint configuration, library setup, assembly discovery
+  error-handling:
+    description: ProblemDetails format, IExceptionHandler chain, custom exception types, frontend error propagation, toast display
+  response-format:
+    description: Response wrapping, request/response naming, Contract DTOs
+
+database:
+  dapper-usage:
+    description: Dapper resilient queries, connection extensions, metrics, Db-prefixed models
+  resilient-data-access:
+    description: Guards against transient connection errors and silent disconnects using Polly and Dapper
+  sql-conventions:
+    description: SQL script numbering, naming, column types, idempotency
+
+dependency-injection:
+  service-registry:
+    description: IServiceRegistry auto-discovery, service lifetimes, keyed services
+
+logging:
+  serilog:
+    description: Serilog ECS format, bootstrap logger, traceid/spanid/correlation-id, no PII
+
+middleware:
+  pipeline-order:
+    description: Middleware registration order, library methods, dev-only middleware
+
+deployment:
+  kubernetes:
+    description: ArgoCD GitOps, Vault integration, health probes, CronJobs, Prometheus scraping
+  docker:
+    description: Dockerfile patterns, no build/test in Docker, separate CronJob Dockerfile
+
+code-quality:
+  analyzers:
+    description: StyleCop, SonarAnalyzer, TreatWarningsAsErrors, XML documentation
+  prohibited-libraries:
+    description: Banned packages - MediatR, elmah, Hangfire, Quartz, Entity Framework
+
+testing:
+  unit-tests:
+    description: xUnit, FluentAssertions, architecture tests, 65% coverage target
+
+background-jobs:
+  console-apps:
+    description: Separate console CLIs for background jobs, K8s CronJobs, not IHostedService
+
+security:
+  security-rules:
+    description: Auth requirements, no PII in logs, CORS config, OWASP/CWE awareness, extension method scope

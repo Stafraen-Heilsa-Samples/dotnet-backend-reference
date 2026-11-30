@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Audit.Endpoints.AuditingEndpoints</AssemblyName>
+        <RootNamespace>Directorate.Health.Audit.Endpoints.AuditingEndpoints</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Directorate.Health.Library.FastEndpoints" Version="2026.6.25.1034" />
+        <PackageReference Include="Microsoft.OpenApi.Kiota.Builder" Version="1.38.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Core\Contracts\Contracts.csproj" />
+      <ProjectReference Include="..\..\Managers\AuditManager\AuditManager.csproj" />
+    </ItemGroup>
+
+</Project>

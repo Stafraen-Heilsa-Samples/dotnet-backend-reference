@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+    <title>Directorate of Health Auditing API</title>
+    <!-- needed for adaptive design -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:300,400,700|Roboto:300,400,700" />
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <!--
+    ReDoc doesn't change outer page styles
+    -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+<!-- Generate integrity hashes at https://www.srihash.org/ -->
+<script src="https://cdn.jsdelivr.net/npm/redoc@2.2.0/bundles/redoc.standalone.js" integrity="sha256-WCuodUNv1qVh0oW5fjnJDwb5AwOue73jKHdI9z8iGKU=" crossorigin="anonymous"></script>
+<script>
+    /*
+    * See more about theming at
+    *   https://github.com/Redocly/redoc/issues/469#issuecomment-384404518
+    *   https://github.com/Redocly/redoc/blob/master/src/theme.ts
+    * */
+    Redoc.init(
+        "/swagger/v1/swagger.json",
+        {
+            suppressWarnings: true,
+            disableSearch: true,
+            nativeScrollbars: true,
+            hideLoading: true,
+            hideHostname: false,
+            hideDownloadButton: true,
+            sortPropsAlphabetically: true,
+            requiredPropsFirst: true,
+            jsonSampleExpandLevel: 1,
+            hideSingleRequestSampleTab: true,
+            pathInMiddlePanel: true,
+            enumSkipQuotes: true
+        },
+        document.body,
+        function () {
+            // Fixing spacing around groups
+            $('h1').parent().css('padding-bottom', '0')
+        }
+    )
+</script>
+</body>
+</html>

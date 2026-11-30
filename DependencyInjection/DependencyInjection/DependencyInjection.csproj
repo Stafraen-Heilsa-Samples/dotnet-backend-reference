@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Audit.DependencyInjection</AssemblyName>
+        <RootNamespace>Directorate.Health.Audit.DependencyInjection</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Core\Configuration\Configuration.csproj" />
+      <ProjectReference Include="..\..\Core\Contracts\Contracts.csproj" />
+      <ProjectReference Include="..\..\Core\Providers\Providers.csproj" />
+      <ProjectReference Include="..\..\Endpoints\AuditingEndpoints\AuditingEndpoints.csproj" />
+      <ProjectReference Include="..\..\Managers\AuditManager\AuditManager.csproj" />
+      <ProjectReference Include="..\..\Repositories\AuditDatabaseAccess\AuditDatabaseAccess.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Directorate.Health.Library.FastEndpoints.VersionEndpoint" Version="2026.6.25.1034" />
+        <PackageReference Include="Digital.Health.Library.DependencyInjection" Version="2026.9.22.1828" />
+        <PackageReference Include="Microsoft.OpenApi.Kiota.Builder" Version="1.38.0" />
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <AssemblyName>Directorate.Health.Audit.Core.Contracts</AssemblyName>
+        <RootNamespace>Directorate.Health.Audit.Core.Contracts</RootNamespace>
+
+        <!-- Disable the Error CS8618 : Non-nullable property FIELD must contain a non-null value when exiting constructor. Consider declaring the property as nullable. -->
+        <NoWarn>CS8618</NoWarn>
+    </PropertyGroup>
+
+    <!-- nuget package configuration -->
+    <PropertyGroup>
+        <PackageId>Directorate.Health.Audit.Service.Contracts</PackageId>
+        <Authors>MRH</Authors>
+        <Company>Directorate of Health, Iceland</Company>
+
+        <Title>Directorate.Health.Audit.Service.Contracts</Title>
+        <PackageDescription>Public API contracts for the Audit Service</PackageDescription>
+        <PackageTags>Library</PackageTags>
+        <PackageOutputPath>./nupkgs</PackageOutputPath>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <IsPackable>true</IsPackable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="Exceptions\" />
+    </ItemGroup>
+
+</Project>
